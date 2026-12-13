@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="mainTitle">My Personal Calendar</h1>
+        <p id="mainSubtitle">Organize your days, remember your moments.</p>
+    </header>
+
+    <main class="calendar-container">
+        <div class="calendar-switch">
+            <button id="gregorianBtn" class="active-switch">Gregorian</button>
+            <button id="ethiopianBtn">Ethiopian</button>
+        </div>
+        <div class="calendar-header">
+            <button id="prevBtn">❮</button>
+            <h2 id="monthYear"></h2>
+            <button id="todayBtn">Today</button>
+            <button id="nextBtn">❯</button>
+        </div>
+
+        <div class="calendar">
+            <div class="day-name">Sun</div>
+            <div class="day-name">Mon</div>
+            <div class="day-name">Tue</div>
+            <div class="day-name">Wed</div>
+            <div class="day-name">Thu</div>
+            <div class="day-name">Fri</div>
+            <div class="day-name">Sat</div>
+
+            <div id="calendarDays" class="calendar-days"></div>
+        </div>
+
+        <section class="event-section">
+            <h2 id="eventSectionTitle">My Events</h2>
+            <p id="selectedDate">Select a date to add an event.</p>
+            <select id="eventCategory">
+                <option value="Personal">Personal</option>
+                <option value="Study">Study</option>
+                <option value="Work">Work</option>
+                <option value="Other">Other</option>
+            </select>
+            <input type="text" id="eventInput" placeholder="Enter your event">
+            <button id="addEventBtn">Add Event</button>
+
+            <ul id="eventList"></ul>
+        </section>
+
+        <section class="mood-section">
+            <h2 id="moodSectionTitle">My Daily Mood 💜</h2>
+            <p id="moodSectionSubtitle">How are you feeling today?</p>
+
+            <div class="mood-options">
+                <button class="mood-btn" data-mood="Happy">😊</button>
+                <button class="mood-btn" data-mood="Excited">🤩</button>
+                <button class="mood-btn" data-mood="Calm">😌</button>
+                <button class="mood-btn" data-mood="Sad">😔</button>
+                <button class="mood-btn" data-mood="Tired">😴</button>
+            </div>
+
+            <p id="moodResult">Choose your mood.</p>
+        </section>
+
+        <section class="memory-section">
+            <h2 id="memorySectionTitle"> Memory of the Day</h2>
+            <p id="memorySectionSubtitle">What special moment do you want to remember?</p>
+            <input type="date" id="memoryDate">
+            <textarea id="memoryInput" placeholder="Write your memory here..."></textarea>
+            <button id="saveMemoryBtn">Save Memory</button>
+            <p id="memoryResult"></p>
+            <div class="saved-memories-box">
+                <h3 id="savedMemoriesTitle">Saved Memories</h3>
+                <input type="text" id="memorySearchInput" placeholder="Search saved memories...">
+                <ul id="savedMemoriesList"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p id="footerText">© 2026 My Personal Calendar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
